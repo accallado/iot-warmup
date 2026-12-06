@@ -1,0 +1,8 @@
+# Wi-Fi name and password: never commit
+secrets.py
+
+# MicroPython firmware: download it from micropython.org instead
+*.bin
+
+# macOS
+.DS_Store
